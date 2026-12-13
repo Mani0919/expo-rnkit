@@ -1,70 +1,96 @@
-# RNKIT 🚀
-### Expo Project Generator CLI
+<p align="center">
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+</p>
 
-RNKIT is a command-line tool that scaffolds a clean Expo React Native project and optionally configures common production tools automatically.
+<h1 align="center">RNKit 🚀</h1>
+<p align="center"><b>Scaffold a production-ready Expo project in seconds.</b></p>
 
-You can install only what you need:
-
-- NativeWind (Tailwind CSS for React Native)
-- TanStack Query (server state management)
-- AsyncStorage (local persistence)
-- Clean src/app architecture
-- Ready-to-run layout setup
-
-No manual configuration. Start building immediately.
+<p align="center">
+  <a href="https://www.npmjs.com/package/@mani_0919/rnkit"><img src="https://img.shields.io/npm/v/@mani_0919/rnkit?style=for-the-badge&logo=npm" /></a>
+</p>
 
 ---
 
-## 📦 Usage
+## Why RNKit?
 
-Run instantly without installing:
+Starting a new React Native app means the same setup every time: folder structure, NativeWind, a query client, local storage… RNKit does it interactively, so you skip the boilerplate and start building.
 
+You install **only what you need**:
+
+- 🎨 **NativeWind** — Tailwind CSS for React Native
+- 🔄 **TanStack Query** — server-state management
+- 💾 **AsyncStorage** — local persistence
+- 🧱 A clean **`src/app`** architecture
+- ✅ Ready-to-run layout setup
+
+---
+
+## 📦 Install & Run
+
+Run instantly with `npx` (no install):
+
+```bash
 npx @mani_0919/rnkit myApp
+```
 
 Or install globally:
 
+```bash
 npm install -g @mani_0919/rnkit
 rnkit myApp
+```
 
----
+## ▶️ Start your app
 
-## ▶️ Start the App
-
+```bash
 cd myApp
 npx expo start -c
+```
 
 ---
 
 ## 🧠 Interactive Setup
 
-RNKIT will ask step-by-step:
+RNKit walks you through each step:
 
-Project name
-Run reset-project
-Install NativeWind
-Install TanStack Query
-Install AsyncStorage
+1. **Project name**
+2. Run `reset-project`
+3. Install **NativeWind**?
+4. Install **TanStack Query**?
+5. Install **AsyncStorage**?
 
-Only selected features will be installed — keeping your project lightweight.
+Only the features you select are installed — keeping your project lightweight.
 
 ---
 
-## 🔄 Always Use Latest Version
+## 🔄 Always get the latest
 
+```bash
 npx @mani_0919/rnkit
+```
 
 ---
 
 ## ⚙️ Requirements
 
-Node.js 18+
-npm
-Internet connection
+- Node.js **18+**
+- npm
+- Internet connection
+
+---
+
+## 🗺 Roadmap
+
+- [ ] Add Zustand option
+- [ ] Add Expo Router vs. React Navigation choice
+- [ ] Prettier + ESLint setup
+- [ ] Non-interactive `--yes` flag for CI
 
 ---
 
 ## 🧑‍💻 Author
 
-Mani
-
----
+**Mani** — [GitHub](https://github.com/Mani0919) · [LinkedIn](https://linkedin.com/in/manikanta-tangudu)
